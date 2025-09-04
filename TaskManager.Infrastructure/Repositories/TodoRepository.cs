@@ -1,9 +1,9 @@
 using System;
-using TaskManager.TaskManager.Application.DTOs;
-using TaskManager.TaskManager.Application.Interfaces;
-using TaskManager.TaskManager.Domain.Entities;
+using TaskManager.Application.DTOs;
+using TaskManager.Application.Interfaces;
+using TaskManager.Domain.Entities;
 
-namespace TaskManager.TaskManager.Infrastructure.Repositories;
+namespace TaskManager.Infrastructure.Repositories;
 
 public class TodoRepository : ITodoRepository
 {

@@ -1,7 +1,7 @@
 using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace TaskManager.TaskManager.Application.DTOs;
+namespace TaskManager.Application.DTOs;
 
 public class CreateTodoRequest
 {

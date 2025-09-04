@@ -1,8 +1,8 @@
 using System;
-using TaskManager.TaskManager.Application.DTOs;
-using TaskManager.TaskManager.Domain.Entities;
+using TaskManager.Application.DTOs;
+using TaskManager.Domain.Entities;
 
-namespace TaskManager.TaskManager.Application.Interfaces;
+namespace TaskManager.Application.Interfaces;
 
 public interface ITodoRepository
 {

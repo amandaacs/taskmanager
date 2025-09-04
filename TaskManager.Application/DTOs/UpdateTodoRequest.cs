@@ -1,8 +1,8 @@
 using System;
 using System.ComponentModel.DataAnnotations;
-using TaskManager.TaskManager.Domain.Enums;
+using TaskManager.Domain.Enums;
 
-namespace TaskManager.TaskManager.Application.DTOs;
+namespace TaskManager.Application.DTOs;
 
 public class UpdateTodoRequest
 {

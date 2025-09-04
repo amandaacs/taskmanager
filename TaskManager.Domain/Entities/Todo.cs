@@ -1,7 +1,7 @@
 using System;
-using TaskManager.TaskManager.Domain.Enums;
+using TaskManager.Domain.Enums;
 
-namespace TaskManager.TaskManager.Domain.Entities;
+namespace TaskManager.Domain.Entities;
 
 public class Todo
 {

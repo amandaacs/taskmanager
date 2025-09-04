@@ -1,4 +1,4 @@
-namespace TaskManager.TaskManager.Domain.Enums;
+namespace TaskManager.Domain.Enums;
 
 public enum Status
 {

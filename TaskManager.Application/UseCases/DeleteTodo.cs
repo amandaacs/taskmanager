@@ -1,7 +1,7 @@
 using System;
-using TaskManager.TaskManager.Application.Interfaces;
+using TaskManager.Application.Interfaces;
 
-namespace TaskManager.TaskManager.Application.UseCases;
+namespace TaskManager.Application.UseCases;
 
 public class DeleteTodo
 {
